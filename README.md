@@ -1,6 +1,6 @@
 # Hi, I'm Amelia
 
-I help manufacturers and growing businesses remove bottlenecks in production and reporting. Using Python, SQL and AI automation, I turn messy production and operations data into clean pipelines, live dashboards and automations that save hours every week.
+I help businesses turn messy data into clear answers and time-saving automations, using Python, SQL, machine learning and NLP.
 
 I'm a data scientist in Melbourne, Australia. I work in Python with pandas and scikit-learn, and I like turning messy text and tabular data into clear answers: NLP, sentiment and text analytics, machine learning models, and data pipelines that scale across many CPU cores or cloud machines.
 
