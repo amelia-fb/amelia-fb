@@ -18,4 +18,4 @@ I help businesses turn messy data into clear answers and time-saving automations
 
 ## Contact
 
-Email [amelia.datawork@gmail.com](mailto:amelia.datawork@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/amelia-fleischer-boermans-95123a168).
+Email [amelia.datawork@gmail.com](mailto:amelia.datawork@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/amelia-fleischer-boermans).
