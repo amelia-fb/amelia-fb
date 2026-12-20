@@ -5,7 +5,7 @@ I help businesses turn messy data into clear answers and time-saving automations
 ## Skills
 
 - **AI and LLMs:** local LLM agents with tool use, RAG, evals (Ollama, embeddings)
-- **ML and NLP:** scikit-learn, PyTorch (basics), NLI, text classification, sentiment analysis
+- **ML and NLP:** scikit-learn, PyTorch, Hugging Face Transformers, NLI, text classification, sentiment analysis
 - **Data:** Python, SQL, pandas, data pipelines, multiprocessing
 - **Visualisation:** matplotlib, geopandas maps, dashboards
 
